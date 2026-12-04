@@ -2,7 +2,7 @@
 
 | **Name:Prethal sri S** | | **Reg. No.: 26000045** | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section: 26ODJ153** | |
+| **Date: 3.12.2026** | | **Batch / Section: 26ODJ153** | |
 
 ---
 
@@ -46,35 +46,33 @@ To control the status of the given lamp by using two-way switches.
 ## A. DIRECT CONNECTION
 
 ### Circuit diagram
-<img width="846" height="437" alt="image" src="https://github.com/user-attachments/assets/068cde9d-376b-4897-93fc-1cb9dad93acc" />
 
 
 **Figure 1:** Staircase wiring – direct connection
-<img width="733" height="435" alt="image" src="https://github.com/user-attachments/assets/fc7c42d8-316b-44d6-83fc-9c0f4fe700aa" />
+<img width="1321" height="824" alt="WhatsApp Image 2026-12-04 at 8 00 12 PM" src="https://github.com/user-attachments/assets/9fcd29c6-bfa0-4627-adb6-a383133f1c75" />
 
 ### Tabulation 1: Truth table – direct connection
 
 *Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
 
-<img width="1600" height="1372" alt="WhatsApp Image 2026-10-25 at 6 43 42 PM" src="https://github.com/user-attachments/assets/2e1eb430-4634-4de0-9f06-931f7cce7ae7" />
+<img width="627" height="372" alt="image" src="https://github.com/user-attachments/assets/25f284c7-d47b-4027-a6ca-45a638b1e48b" />
 
 
 ## B. CROSS CONNECTION
 
 ### Circuit diagram
 
-<img width="763" height="458" alt="image" src="https://github.com/user-attachments/assets/22393e09-b035-483a-81be-28722b0734b0" />
 
 
 **Figure 2:** 
-<img width="790" height="422" alt="image" src="https://github.com/user-attachments/assets/b99dd79e-a2bf-403f-b92d-e84fa0b8993c" />
+<img width="1077" height="771" alt="WhatsApp Image 2026-12-04 at 8 00 26 PM" src="https://github.com/user-attachments/assets/d7ba6641-3de3-4b73-905e-b35ee612e84a" />
 
 
 ### Tabulation 2: Truth table – cross connection
 
 *Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
 
-<img width="1600" height="1136" alt="WhatsApp Image 2026-10-25 at 6 43 43 PM (1)" src="https://github.com/user-attachments/assets/d691b462-4031-46ab-bd45-656c192a9a14" />
+<img width="542" height="277" alt="image" src="https://github.com/user-attachments/assets/8b9f85d9-89a2-4f35-85a1-993fabd173a5" />
 
 ## SIMULATION USING PROTEUS
 
