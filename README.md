@@ -55,7 +55,7 @@ To control the status of the given lamp by using two-way switches.
 
 *Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
 
-<img width="627" height="372" alt="image" src="https://github.com/user-attachments/assets/25f284c7-d47b-4027-a6ca-45a638b1e48b" />
+<img width="1530" height="1080" alt="WhatsApp Image 2026-12-06 at 4 48 29 PM" src="https://github.com/user-attachments/assets/f3dbfa86-293c-4205-ba50-cae159701ed1" />
 
 
 ## B. CROSS CONNECTION
@@ -72,7 +72,7 @@ To control the status of the given lamp by using two-way switches.
 
 *Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
 
-<img width="542" height="277" alt="image" src="https://github.com/user-attachments/assets/8b9f85d9-89a2-4f35-85a1-993fabd173a5" />
+<img width="1080" height="868" alt="WhatsApp Image 2026-12-06 at 4 48 42 PM" src="https://github.com/user-attachments/assets/850746a9-bc9b-46a5-9b55-5603912ff0d7" />
 
 ## SIMULATION USING PROTEUS
 
